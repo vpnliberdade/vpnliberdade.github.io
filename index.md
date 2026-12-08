@@ -1,11 +1,11 @@
 ﻿---
 layout: default
-title: "Melhores VPNs 2026 para Brasil e Portugal: streaming, Wi-Fi público e testes diários"
-description: "VPN Liberdade compara StrongVPN, ExpressVPN, Surfshark e FlowVPN para Netflix, Disney+, Prime Video, futebol, viagens, Wi-Fi público, privacidade e velocidade. Gráfico de teste atualizado todos os dias."
+title: "Melhores VPNs 2026 para Brasil e Portugal: streaming, Wi-Fi público e testes de velocidade"
+description: "VPN Liberdade compara StrongVPN, ExpressVPN, Surfshark e FlowVPN para Netflix, Disney+, Prime Video, futebol, viagens, Wi-Fi público, privacidade e velocidade. Histórico de medições de velocidade."
 ---
 
-# Melhores VPNs 2026 para Brasil e Portugal: streaming, Wi-Fi público e testes diários
-**Última atualização: 1 de dezembro de 2026 - VPN Liberdade**
+# Melhores VPNs 2026 para Brasil e Portugal: streaming, Wi-Fi público e testes de velocidade
+**Última atualização: 8 de dezembro de 2026 - VPN Liberdade**
 
 Esta comparação começa pelo Brasil: preço em reais, Globoplay, CazéTV, Premiere, apps bancários, Smart TV e Wi-Fi de viagem. Portugal continua coberto numa rota própria para RTP Play, SIC, TVI, Sport TV e serviços sujeitos às regras da União Europeia. A língua é comum; servidor, moeda, pagamento e plataformas não são.
 
@@ -21,7 +21,9 @@ Se StrongVPN passar no seu aparelho, na sua rota Brasil-ou-Portugal e no aplicat
 
 Servidor, operadora, horário, protocolo e distância mudam o resultado. O gráfico compara as quatro VPNs dentro do mesmo projeto e mostra tendência relativa; não garante a mesma velocidade na sua casa.
 
-<img src="./image/speed_test/vpn_speed_test_combined.png" alt="Teste diário de velocidade de StrongVPN, ExpressVPN, Surfshark e FlowVPN" width="1000"/>
+<img src="./image/speed_test/vpn_speed_test_combined.png?v=20261206-aws-5aa38737" alt="Medições de velocidade das VPNs" width="1000"/>
+
+Registros da AWS até 6 de dezembro de 2026: médias de download e upload por período. Esses dados não medem desempenho por região nem taxas de reprodução.
 
 StrongVPN não precisa liderar cada barra para continuar em primeiro. Ela precisa atingir a velocidade necessária no serviço que motivou a compra e manter a vantagem de custo inicial. ExpressVPN é a alternativa premium, Surfshark atende muitos aparelhos e FlowVPN serve para uma verificação curta com renovação automática via PayPal.
 
@@ -128,7 +130,7 @@ Os dois guias mantêm a mesma ordem do site: StrongVPN, ExpressVPN, Surfshark, F
 ### 15. [Melhores Recursos de VPN pra Games – Suba de Nível no Seu Jogo](#vpn-features-for-gaming)
 ### 16. [Guia Passo a Passo: Assistir Conteúdo Global de Streaming com uma VPN](#guide-to-streaming-with-vpn)
 #### 17.1 [Como Netflix & Hulu Detectam & Bloqueiam Conexões VPN](#how-netflix-and-hulu-detect-and-block-vpns)
-### 17. [Relatório Detalhado de Testes de Velocidade VPN (Atualização Diária Fresca – 1 de dezembro de 2026)](#detailed-vpn-speed-test-report)
+### 17. [Relatório Detalhado de Testes de Velocidade VPN](#detailed-vpn-speed-test-report)
 #### 18.1 [Taxas de Sucesso de Conexão por Continente](#vpn-connection-success-rates-by-continent)
 #### 18.2 [Testes de Velocidade VPN em Regiões Globais](#vpn-speed-tests-global-regions)
 #### 18.3 [Taxas de Sucesso de Conexão Netflix por Continente](#netflix-connection-success-rates-by-continent)
@@ -138,7 +140,7 @@ Os dois guias mantêm a mesma ordem do site: StrongVPN, ExpressVPN, Surfshark, F
 ### 20. [BitTorrent com VPN – Setup & Melhores Práticas](#bittorrent-with-vpn-setup-tips)
 ### 21. [FlowVPN pra Apple TV – Por Que Se Destaca](#vpn-for-apple-tv)
 #### 23.1 [Limitações Comuns de VPN & Como Resolver](#vpn-limitations-and-solutions)
-**Última atualização:** 1 de dezembro de 2026
+**Última atualização:** 8 de dezembro de 2026
 
 >Este guia foca no uso real de VPN para streaming, viagens, trabalho remoto, Wi-Fi público e privacidade. Muitos sites apenas copiam listas de marcas, mas não explicam se a VPN serve para assistir a um app específico, proteger uma conexão em hotel ou manter velocidade estável em videochamadas. Aqui reunimos testes de velocidade, tutoriais e critérios práticos para escolher com menos risco.
 
@@ -1335,7 +1337,9 @@ Obrigado por ler nosso guia diário fresco de VPN. Fique seguro, jogue pesado e 
 
 
 <a name="detailed-vpn-speed-test-report"></a>
-## Relatório Detalhado de Testes de Velocidade VPN (Atualização Diária Fresca – 1 de dezembro de 2026)
+## Relatório Detalhado de Testes de Velocidade VPN
+
+Os gráficos por região e plataforma abaixo são exemplos, não taxas de conexão ou reprodução medidas.
 
 ### Testes de Velocidade VPN em Regiões Globais
 <a name="vpn-speed-tests-global-regions"></a>
@@ -1435,7 +1439,7 @@ Destaques principais:
 - **América do Norte**: Extremamente alta em todos os provedores.
 - **África & América do Sul**: Médias mais baixas por desafios de infraestrutura local e menos servidores otimizados, mas ainda viável com opções próximas.
 
-Escolha baseado na sua localização — essas taxas são médias de testes diários nos últimos 7–30 dias.
+Escolha baseado na sua localização — essas taxas são médias de testes de velocidade nos últimos 7–30 dias.
 
 <img src="./image/speed_test/vpn_connection_netflix.png?v=20260706-speed" alt="Taxas de Sucesso de Conexão Netflix por Continente" width="1000"/>
 
