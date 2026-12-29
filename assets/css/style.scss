@@ -53,8 +53,6 @@ $hr-border-color: #eff0f1 !default;
 /* ===== Brazilian Portuguese VPN Site Theme / Brazil Trust Review Style ===== */
 
 :root {
-  --site-bg-start: #ecfdf5;
-  --site-bg-end: #ffffff;
   --site-primary: #16a34a;
   --site-primary-dark: #166534;
   --site-primary-soft: #dcfce7;
@@ -69,10 +67,7 @@ $hr-border-color: #eff0f1 !default;
 }
 
 body {
-  background:
-    radial-gradient(circle at top left, rgba(22, 163, 74, 0.14), transparent 32%),
-    radial-gradient(circle at top right, rgba(250, 204, 21, 0.16), transparent 28%),
-    linear-gradient(180deg, var(--site-bg-start) 0%, var(--site-bg-end) 360px) !important;
+  background: var(--site-card) !important;
   color: var(--site-text) !important;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter",
     "Noto Sans", Arial, sans-serif !important;
@@ -82,8 +77,19 @@ body {
 /* ===== Cayman Header ===== */
 
 .page-header {
-  background-image: linear-gradient(135deg, #064e3b, #15803d, #facc15) !important;
+  background: #eaf5ec !important;
+  color: var(--site-heading);
   padding: 4.5rem 1rem 4rem !important;
+}
+
+.page-header .btn {
+  background-color: var(--site-card);
+  border-color: var(--site-primary-dark);
+  color: var(--site-primary-dark);
+}
+
+.page-header .btn:hover {
+  background-color: var(--site-primary-soft);
 }
 
 .project-name {
@@ -92,7 +98,8 @@ body {
 }
 
 .project-tagline {
-  opacity: 0.93 !important;
+  color: var(--site-text);
+  opacity: 1 !important;
 }
 
 /* ===== Main Content ===== */
@@ -149,7 +156,7 @@ body {
 /* ===== Links ===== */
 
 .main-content a {
-  color: var(--site-primary) !important;
+  color: var(--site-primary-dark) !important;
   font-weight: 700 !important;
   text-decoration: none !important;
   text-underline-offset: 3px !important;

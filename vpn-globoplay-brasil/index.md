@@ -10,7 +10,7 @@ Globoplay pode abrir normalmente fora do Brasil e ainda limitar um canal ao vivo
 
 Para descobrir a causa, separe quatro camadas: IP brasileiro, sessão/cookies, região da conta e dispositivo. Trocar de VPN sem fazer esse diagnóstico pode repetir o mesmo erro.
 
-> **Teste curto:** conecte a um servidor no Brasil, confirme IP e DNS, abra uma janela anônima, entre na conta e reproduza o conteúdo real por 15 minutos. Teste ao vivo e sob demanda separadamente.
+> **Antes de pagar:** consulte [os países e planos do Globoplay Internacional](https://ajuda.globo.com/old/s/article/Os-Produtos-Globo-estao-disponiveis-no-exterior). Na sua rede habitual, entre na conta sem VPN e procure o título ou o canal em vez de testar só a página inicial. O catálogo sob demanda e a programação ao vivo podem ter regras diferentes.
 
 ## O que exatamente está falhando?
 

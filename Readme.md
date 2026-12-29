@@ -48,6 +48,8 @@ StrongVPN não precisa liderar cada barra para continuar em primeiro. Ela precis
 
 Uma VPN muda a rota e o IP. Ela não cria CPF, NIF, cartão local, residência nem direitos de conteúdo. Conta, pagamento, GPS, loja de aplicativos e regras da plataforma também precisam ser considerados.
 
+**Mora fora do Brasil e quer ver uma novela específica?** O [Globoplay Internacional](https://ajuda.globo.com/old/s/article/Os-Produtos-Globo-estao-disponiveis-no-exterior) já atende alguns países, mas o catálogo varia. Procure o título na sua conta antes de contratar outra ferramenta. **Em viagem fora de Portugal?** A [RTP Play](https://media.rtp.pt/ajuda/) está acessível no estrangeiro; alguns programas e diretos ficam de fora por direitos de transmissão. Se um episódio funciona e o jogo não, verifique os direitos do jogo antes de culpar a conexão.
+
 ## Preço em reais, euros e dólares
 
 Referências de 27 de dezembro de 2026: 1 USD ≈ R$5,73 ([PTAX do Banco Central do Brasil](https://ptax.bcb.gov.br/ptax_internet/consultarUltimaCotacaoDolar.do)) e 1 USD ≈ €0,91 ([taxa de referência do BCE](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html)). Câmbio do cartão, IOF, IVA, impostos e campanha podem alterar o total; confirme o valor cobrado no checkout.
@@ -89,7 +91,7 @@ Aviso: podemos receber comissão quando uma compra é feita pelos links. Isso n�
 
 ## Guias locais: Brasil e Portugal precisam de rotas diferentes
 
-Globoplay precisa de uma rota brasileira; RTP Play, TVI Player e OPTO dependem de uma rota portuguesa e dos direitos de cada programa. Misturar tudo numa única recomendação cria expectativas erradas.
+No Brasil, comece pelo catálogo do Globoplay e pelo país da conta. Em Portugal, compare o que a RTP Play, a TVI e a OPTO disponibilizam no país em que você está. O que importa é o programa que você quer ver, não apenas conseguir abrir a plataforma.
 
 - **Brasil:** [Como testar VPN para Globoplay fora do Brasil sem confundir IP, conta e aparelho](./vpn-globoplay-brasil/)
 - **Portugal:** [Como ver RTP Play, TVI Player e OPTO no estrangeiro: diagnóstico e teste de VPN](./vpn-tv-portuguesa-estrangeiro/)
