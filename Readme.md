@@ -5,7 +5,7 @@ description: "VPN Liberdade compara StrongVPN, ExpressVPN, Surfshark e FlowVPN p
 ---
 
 # Melhores VPNs 2026 para Brasil e Portugal: streaming, Wi-Fi público e testes de velocidade
-**Última atualização: 27 de dezembro de 2026 - VPN Liberdade**
+**Última atualização: 1 de janeiro de 2027 - VPN Liberdade**
 
 Esta comparação começa pelo Brasil: preço em reais, Globoplay, CazéTV, Premiere, apps bancários, Smart TV e Wi-Fi de viagem. Portugal continua coberto numa rota própria para RTP Play, SIC, TVI, Sport TV e serviços sujeitos às regras da União Europeia. A língua é comum; servidor, moeda, pagamento e plataformas não são.
 
@@ -52,7 +52,7 @@ Uma VPN muda a rota e o IP. Ela não cria CPF, NIF, cartão local, residência n
 
 ## Preço em reais, euros e dólares
 
-Referências de 27 de dezembro de 2026: 1 USD ≈ R$5,73 ([PTAX do Banco Central do Brasil](https://ptax.bcb.gov.br/ptax_internet/consultarUltimaCotacaoDolar.do)) e 1 USD ≈ €0,91 ([taxa de referência do BCE](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html)). Câmbio do cartão, IOF, IVA, impostos e campanha podem alterar o total; confirme o valor cobrado no checkout.
+Referências de 1 de janeiro de 2027: 1 USD ≈ R$5,73 ([PTAX do Banco Central do Brasil](https://ptax.bcb.gov.br/ptax_internet/consultarUltimaCotacaoDolar.do)) e 1 USD ≈ €0,91 ([taxa de referência do BCE](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html)). Câmbio do cartão, IOF, IVA, impostos e campanha podem alterar o total; confirme o valor cobrado no checkout.
 
 | VPN | Preço de referência | Leitura prática |
 |---|---|---|
@@ -81,7 +81,7 @@ O mercado em português não precisa de uma tradução única. Brasil e Portugal
 Aviso: podemos receber comissão quando uma compra é feita pelos links. Isso não transforma o gráfico em garantia nem substitui o teste no seu aparelho e na sua rede.
 
 <!-- NEWS_START -->
-#### 27 de dezembro de 2026: notícias de VPN, privacidade e cibersegurança
+#### 1 de janeiro de 2027: notícias de VPN, privacidade e cibersegurança
 - **Caixa alerta para fraudes em compras online no Brasil**: Na orientação de 23 de novembro, o banco recomenda verificar a loja antes de pagar e desconfiar de descontos fora do padrão. Uma VPN não confirma a legitimidade de uma loja nem de uma cobrança. [Orientações da Caixa](https://caixanoticias.caixa.gov.br/Paginas/Not%C3%ADcias/2026/11-NOVEMBRO/Black-Friday-sem-cilada-confira-dicas-para-comprar-com-seguranca.aspx)
 - **Firefox 161 permite escolher quais sites usam a VPN**: Na versão para computador, onde o recurso está disponível, o navegador pode ativar ou desativar a VPN integrada por site. Os demais aplicativos ficam fora dessas regras. [Anúncio da Mozilla](https://blog.mozilla.org/en/firefox/firefox-161-updates/)
 - **Proton VPN corrige saídas inesperadas da conta no Firefox**: A versão 1.3.11, de 22 de novembro, corrige um problema raro de sessão na extensão do navegador, não no aplicativo VPN do sistema. [Histórico da extensão](https://addons.mozilla.org/en-GB/firefox/addon/proton-vpn-firefox-extension/versions/)
@@ -142,7 +142,7 @@ Os dois guias mantêm a mesma ordem do site: StrongVPN, ExpressVPN, Surfshark, F
 ### 20. [BitTorrent com VPN – Setup & Melhores Práticas](#bittorrent-with-vpn-setup-tips)
 ### 21. [FlowVPN pra Apple TV – Por Que Se Destaca](#vpn-for-apple-tv)
 #### 23.1 [Limitações Comuns de VPN & Como Resolver](#vpn-limitations-and-solutions)
-**Última atualização:** 27 de dezembro de 2026
+**Última atualização:** 1 de janeiro de 2027
 
 >Este guia foca no uso real de VPN para streaming, viagens, trabalho remoto, Wi-Fi público e privacidade. Muitos sites apenas copiam listas de marcas, mas não explicam se a VPN serve para assistir a um app específico, proteger uma conexão em hotel ou manter velocidade estável em videochamadas. Aqui reunimos testes de velocidade, tutoriais e critérios práticos para escolher com menos risco.
 
